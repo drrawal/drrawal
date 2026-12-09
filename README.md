@@ -1,16 +1,13 @@
-## Hi there 👋
+# Dambarbhadur Rawal
 
-<!--
-**dambar1988/dambar1988** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior GenAI & Agentic AI Engineer at Toyota North America, Plano, Texas | PhD, Nirwan University
 
-Here are some ideas to get you started:
+Generative AI, Agentic AI, LangChain, RAG, Java, Spring Boot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect
+
+- Website: https://muse.ai/s/dambarbhadur-rawal-xjxv6zi9xtxsbqxh/q5nJFBWNk9g97OUYI4KL6NDGP-EREFDewYxm4K7Cx4Q
+- LinkedIn: https://www.linkedin.com/in/dambarbhadur-rawal-6497b646
+- Google Scholar: https://scholar.google.com/citations?user=P9quIxcAAAAJ
+- ORCID: https://orcid.org/0009-0008-2522-5755
+- ResearchGate: https://www.researchgate.net/profile/Dambarbhadur-Rawal
